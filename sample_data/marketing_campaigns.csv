@@ -1,0 +1,79 @@
+record_id,week_start,campaign,channel,region,impressions,clicks,leads,conversions,spend_inr,attributed_revenue_inr
+MKT-001,2026-08-03,Search - Atlas Trial,Search Ads,North,6448,496,67,17,28830,149600
+MKT-002,2026-08-10,Search - Atlas Trial,Search Ads,South,6862,521,73,19,29915,167200
+MKT-003,2026-08-17,Search - Atlas Trial,Search Ads,East,7276,546,79,21,31000,184800
+MKT-004,2026-08-24,Search - Atlas Trial,Search Ads,West,7690,571,77,23,32085,202400
+MKT-005,2026-08-31,Search - Atlas Trial,Search Ads,North,8104,596,83,21,33170,184800
+MKT-006,2026-09-07,Search - Atlas Trial,Search Ads,South,7075,510,73,19,28830,167200
+MKT-007,2026-09-14,Search - Atlas Trial,Search Ads,East,7489,535,72,20,29915,176000
+MKT-008,2026-09-21,Search - Atlas Trial,Search Ads,West,7903,560,78,22,31000,193600
+MKT-009,2026-09-28,Search - Atlas Trial,Search Ads,North,8317,585,84,21,32085,184800
+MKT-010,2026-10-05,Search - Atlas Trial,Search Ads,South,9134,641,86,24,33920,211200
+MKT-011,2026-10-12,Search - Atlas Trial,Search Ads,East,7910,540,75,21,29580,184800
+MKT-012,2026-10-19,Search - Atlas Trial,Search Ads,West,8337,566,82,22,30665,193600
+MKT-013,2026-10-26,Search - Atlas Trial,Search Ads,North,8751,591,79,21,31750,184800
+MKT-014,2026-08-03,Search - Business Analytics,Search Ads,South,7170,478,67,16,27020,152000
+MKT-015,2026-08-10,Search - Business Analytics,Search Ads,East,7589,500,73,17,28000,161500
+MKT-016,2026-08-17,Search - Business Analytics,Search Ads,West,8008,522,71,16,28980,152000
+MKT-017,2026-08-24,Search - Business Analytics,Search Ads,North,6777,434,61,14,29960,133000
+MKT-018,2026-08-31,Search - Business Analytics,Search Ads,South,7196,456,66,15,26040,142500
+MKT-019,2026-09-07,Search - Business Analytics,Search Ads,East,7795,490,67,17,27020,161500
+MKT-020,2026-09-14,Search - Business Analytics,Search Ads,West,8214,512,72,16,28000,152000
+MKT-021,2026-09-21,Search - Business Analytics,Search Ads,North,8633,534,78,17,28980,161500
+MKT-022,2026-09-28,Search - Business Analytics,Search Ads,South,7402,446,61,15,29960,142500
+MKT-023,2026-10-05,Search - Business Analytics,Search Ads,East,8226,495,70,17,26790,161500
+MKT-024,2026-10-12,Search - Business Analytics,Search Ads,West,8645,517,75,16,27770,152000
+MKT-025,2026-10-19,Search - Business Analytics,Search Ads,North,9064,539,73,17,28750,161500
+MKT-026,2026-10-26,Search - Business Analytics,Search Ads,South,9483,561,79,19,29730,180500
+MKT-027,2026-08-03,Social - Webinar Series,Social Media,East,13396,788,120,14,21000,103600
+MKT-028,2026-08-10,Social - Webinar Series,Social Media,West,11224,655,93,12,21735,88800
+MKT-029,2026-08-17,Social - Webinar Series,Social Media,North,11874,688,101,13,22470,96200
+MKT-030,2026-08-24,Social - Webinar Series,Social Media,South,12541,722,110,14,19530,103600
+MKT-031,2026-08-31,Social - Webinar Series,Social Media,East,13191,755,107,13,20265,96200
+MKT-032,2026-09-07,Social - Webinar Series,Social Media,West,14164,807,119,15,21000,111000
+MKT-033,2026-09-14,Social - Webinar Series,Social Media,North,11975,673,103,13,21735,96200
+MKT-034,2026-09-21,Social - Webinar Series,Social Media,South,12642,707,100,14,22470,103600
+MKT-035,2026-09-28,Social - Webinar Series,Social Media,East,13292,740,109,13,19530,96200
+MKT-036,2026-10-05,Social - Webinar Series,Social Media,West,14639,814,124,15,21015,111000
+MKT-037,2026-10-12,Social - Webinar Series,Social Media,North,15289,847,120,16,21750,118400
+MKT-038,2026-10-19,Social - Webinar Series,Social Media,South,13117,714,105,14,22485,103600
+MKT-039,2026-10-26,Social - Webinar Series,Social Media,East,13767,747,114,13,23220,96200
+MKT-040,2026-08-03,Social - Product Stories,Social Media,West,11476,604,74,10,24322,77000
+MKT-041,2026-08-10,Social - Product Stories,Social Media,North,12135,634,81,11,25145,84700
+MKT-042,2026-08-17,Social - Product Stories,Social Media,South,12775,663,88,11,21855,84700
+MKT-043,2026-08-24,Social - Product Stories,Social Media,East,13415,692,85,11,22678,84700
+MKT-044,2026-08-31,Social - Product Stories,Social Media,West,11281,575,73,10,23500,77000
+MKT-045,2026-09-07,Social - Product Stories,Social Media,North,12244,621,82,11,24322,84700
+MKT-046,2026-09-14,Social - Product Stories,Social Media,South,12884,650,80,10,25145,77000
+MKT-047,2026-09-21,Social - Product Stories,Social Media,East,13524,679,87,11,21855,84700
+MKT-048,2026-09-28,Social - Product Stories,Social Media,West,14164,708,94,12,22678,92400
+MKT-049,2026-10-05,Social - Product Stories,Social Media,North,12714,627,77,11,24250,84700
+MKT-050,2026-10-12,Social - Product Stories,Social Media,South,13354,656,84,10,25072,77000
+MKT-051,2026-10-19,Social - Product Stories,Social Media,East,14013,686,91,11,25895,84700
+MKT-052,2026-10-26,Social - Product Stories,Social Media,West,14653,715,88,12,22605,92400
+MKT-053,2026-08-03,Email - Upgrade Offer,Email,North,8358,398,62,23,9095,287500
+MKT-054,2026-08-10,Email - Upgrade Offer,Email,South,8804,415,67,25,7905,312500
+MKT-055,2026-08-17,Email - Upgrade Offer,Email,East,7423,345,52,22,8202,275000
+MKT-056,2026-08-24,Email - Upgrade Offer,Email,West,7890,363,57,24,8500,300000
+MKT-057,2026-08-31,Email - Upgrade Offer,Email,North,8336,380,62,22,8798,275000
+MKT-058,2026-09-07,Email - Upgrade Offer,Email,South,9013,408,62,25,9095,312500
+MKT-059,2026-09-14,Email - Upgrade Offer,Email,East,9459,425,66,27,7905,337500
+MKT-060,2026-09-21,Email - Upgrade Offer,Email,West,8078,355,57,23,8202,287500
+MKT-061,2026-09-28,Email - Upgrade Offer,Email,North,8524,372,56,22,8500,275000
+MKT-062,2026-10-05,Email - Upgrade Offer,Email,South,9432,411,64,25,9548,312500
+MKT-063,2026-10-12,Email - Upgrade Offer,Email,East,9899,429,69,27,9845,337500
+MKT-064,2026-10-19,Email - Upgrade Offer,Email,West,10366,447,67,29,8655,362500
+MKT-065,2026-10-26,Email - Upgrade Offer,Email,North,8964,376,59,22,8952,275000
+MKT-066,2026-08-03,Display - Retargeting,Display Ads,South,9154,398,40,8,17670,72000
+MKT-067,2026-08-10,Display - Retargeting,Display Ads,East,9703,418,39,9,18335,81000
+MKT-068,2026-08-17,Display - Retargeting,Display Ads,West,10275,439,43,8,19000,72000
+MKT-069,2026-08-24,Display - Retargeting,Display Ads,North,10824,459,46,9,19665,81000
+MKT-070,2026-08-31,Display - Retargeting,Display Ads,South,11373,479,45,10,20330,90000
+MKT-071,2026-09-07,Display - Retargeting,Display Ads,East,9875,410,40,9,17670,81000
+MKT-072,2026-09-14,Display - Retargeting,Display Ads,West,10424,430,43,8,18335,72000
+MKT-073,2026-09-21,Display - Retargeting,Display Ads,North,10973,450,42,9,19000,81000
+MKT-074,2026-09-28,Display - Retargeting,Display Ads,South,11522,470,46,10,19665,90000
+MKT-075,2026-10-05,Display - Retargeting,Display Ads,East,12646,515,52,11,21080,99000
+MKT-076,2026-10-12,Display - Retargeting,Display Ads,West,10872,434,41,8,18420,72000
+MKT-077,2026-10-19,Display - Retargeting,Display Ads,North,11421,454,44,9,19085,81000
+MKT-078,2026-10-26,Display - Retargeting,Display Ads,South,11993,475,48,10,19750,90000
